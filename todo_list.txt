@@ -1,0 +1,11 @@
+TODO
+
+1. cart.py this should initialize a list e.g. 'comprador_1' = [] this object should be in current_buyers list, and will get items in order to pay them later
+2. finish busqueda_if
+	search needs a string of characters, eventually should take several strings as arguments
+3. charge_bill.py this fn displays current_buyers array, one choses a index and then should be able to see the list of items on the cart with the total amount
+	this fn appends on sales.csv book,author,consignaY/N,%off,total,customer || product,author,consignaY/N,total,customer
+4. the menu is not ready yet but is going great show_content print(:<10, :<15)
+
+Ready
+- Cart
